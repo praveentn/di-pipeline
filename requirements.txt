@@ -1,0 +1,9 @@
+# requirements.txt
+fastapi
+uvicorn
+psycopg2-binary
+pgvector
+sqlalchemy
+sentence-transformers
+pydantic
+scikit-learn
